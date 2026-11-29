@@ -70,8 +70,9 @@ No clone required.[` Install DuckDB`](https://duckdb.org/docs/installation)(`bre
     USE jobs;
     SHOW TABLES;
 
-    SELECT * FROM top_location;
-    SELECT * monthly_summary;
+SELECT * FROM top_locations;
+
+SELECT * FROM monthly_summary;
 ```
 >The short link is just a convenience — the database itself lives at the release asset `URL`, which works in ATTACH directly (use this form in your own README):
 https://github.com/gnazad861/dbt-duckdb-pipline/releases/download/warehouse/prod.duckdb
