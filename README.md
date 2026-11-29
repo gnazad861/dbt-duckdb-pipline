@@ -35,6 +35,8 @@ And the dbt features doing the work:
 
 | **Data tests** | `unique / not_null` on mart grains in [`schema.yml`](analytics/models/schema.yml)
 
+| **Hosted dbt docs** | lineage, descriptions, column tests | [`Live docs sit`](img/dbt_pipeline1.png)
+
 | **Environments** | local `dev` vs CI `prod` targets ['ci/profiles.yml`](ci/profiles.yml)
 
 `dbt` build compiles SQL, materializes models, and fails the run if any test fails — same command locally and in CI.
