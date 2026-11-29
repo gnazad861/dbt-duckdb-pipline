@@ -17,3 +17,4 @@ logs/
 
 # dbt generated files
 .user.yml
+img/
