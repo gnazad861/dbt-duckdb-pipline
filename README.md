@@ -15,6 +15,9 @@
 | --- | --- | --- |
 | **dbt pipeline** | sources → cleaned model → insight marts | [`analytics/models`](analytics/models/schema.yml)
 | **Data tests**| `unique` / `not_null` on every mart grain | [`schema.yml`](analytics/models/schema.yml)
+
+| **Hosted dbt docs** | lineage, descriptions, column tests | [`Live docs sit`](https://gnazad861.github.io/dbt-duckdb-pipline/)
+
 | **Public CI** | build + test + publish on every push | [Action Workflow](.github/workflows)
 | **Environments** | local `dev` vs CI `prod` targets | [`ci/profiles.yml`](ci/profiles.yml)
 | **Published warehouse** | one `ATTACH`, queryable by anyone | [Query It](.github/workflows/dbt_build.yml)
@@ -82,7 +85,7 @@ https://github.com/gnazad861/dbt-duckdb-pipline/releases/download/warehouse/prod
 # 📖 Docs
 Docs are generated with `dbt docs generate` and **published to GitHub Pages:**
 
-→ lukebarousse.github.io/dbt_Analytics_Engineering_Course/project1/
+→ [https://gnazad861.github.io/dbt-duckdb-pipline/](https://gnazad861.github.io/dbt-duckdb-pipline/)
 
 The site shows:
 
